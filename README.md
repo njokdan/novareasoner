@@ -1,4 +1,4 @@
-```markdown
+
 # NovaReasoner v2.8
 
 **A Lightweight Hybrid Neurosymbolic Multi-Agent System for Grounded + Broad Reasoning**
