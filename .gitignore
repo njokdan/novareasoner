@@ -1,20 +1,23 @@
+# Python
 __pycache__/
-*.py[cod]
-*.egg-info/
-dist/
-build/
-.env
-.venv
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
 venv/
-*.log
-wandb/
-checkpoints/
-data/raw/
-data/processed/
-data/synthetic/
-*.safetensors
-*.bin
-*.pt
+.venv/
+
+# Data & Models
 *.pth
+*.pkl
+knowledge_db/
+performance_stats.json
+replay_buffer.pkl
+
+# OS
 .DS_Store
-.ipynb_checkpoints/
+Thumbs.db
+
+# Logs
+*.log

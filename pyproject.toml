@@ -1,0 +1,20 @@
+[project]
+name = "novareasoner"
+version = "2.7.0"
+description = "Hybrid Neurosymbolic Multi-Agent Embodied Reasoning System"
+requires-python = ">=3.12"
+dependencies = [
+    "torch",
+    "numpy",
+    "pandas",
+    "matplotlib",
+    "pygame",
+    "rich",
+    "networkx",
+    "python-sat",
+    "joblib",
+    "tqdm",
+]
+
+[tool.uv]
+dev-dependencies = ["jupyter", "black", "isort"]

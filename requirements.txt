@@ -1,0 +1,24 @@
+# NovaReasoner v2.7 - Hybrid Neurosymbolic Multi-Agent System
+# Core dependencies
+torch
+torchvision
+torchaudio
+numpy
+pandas
+matplotlib
+pygame
+rich
+networkx
+python-sat
+joblib
+tqdm
+
+sentence-transformers
+chromadb
+faiss-cpu
+huggingface-hub
+
+# Optional / Development
+# jupyter
+# black
+# isort
